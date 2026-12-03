@@ -1,0 +1,377 @@
+[
+  {
+    "id": "var-1",
+    "moduleID": "variables",
+    "text": "Which keyword declares a constant whose value cannot change?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "var"
+      },
+      {
+        "id": 2,
+        "text": "let"
+      },
+      {
+        "id": 3,
+        "text": "const"
+      },
+      {
+        "id": 4,
+        "text": "static"
+      }
+    ],
+    "correctChoiceID": 2,
+    "explanation": "let creates a constant; var creates a variable."
+  },
+  {
+    "id": "var-2",
+    "moduleID": "variables",
+    "text": "What type does Swift infer for the value 3.14?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "Int"
+      },
+      {
+        "id": 2,
+        "text": "Float"
+      },
+      {
+        "id": 3,
+        "text": "Double"
+      },
+      {
+        "id": 4,
+        "text": "String"
+      }
+    ],
+    "correctChoiceID": 3,
+    "explanation": "Decimal literals are inferred as Double by default."
+  },
+  {
+    "id": "var-3",
+    "moduleID": "variables",
+    "text": "What does this print?  var score = 5; score += 3; print(score)",
+    "choices": [
+      {
+        "id": 1,
+        "text": "53"
+      },
+      {
+        "id": 2,
+        "text": "8"
+      },
+      {
+        "id": 3,
+        "text": "score"
+      },
+      {
+        "id": 4,
+        "text": "It causes an error"
+      }
+    ],
+    "correctChoiceID": 2,
+    "explanation": "score starts at 5, += 3 makes it 8."
+  },
+  {
+    "id": "var-4",
+    "moduleID": "variables",
+    "text": "Which line correctly declares a String constant named city?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "let city = Pune"
+      },
+      {
+        "id": 2,
+        "text": "String city = \"Pune\""
+      },
+      {
+        "id": 3,
+        "text": "let city: String = \"Pune\""
+      },
+      {
+        "id": 4,
+        "text": "let String city = \"Pune\""
+      }
+    ],
+    "correctChoiceID": 3,
+    "explanation": "Swift uses: let name: Type = value."
+  },
+  {
+    "id": "var-5",
+    "moduleID": "variables",
+    "text": "What is type inference?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "Swift choosing the type from the assigned value"
+      },
+      {
+        "id": 2,
+        "text": "Always writing the type by hand"
+      },
+      {
+        "id": 3,
+        "text": "Converting one type into another"
+      },
+      {
+        "id": 4,
+        "text": "Saving a value to disk"
+      }
+    ],
+    "correctChoiceID": 1,
+    "explanation": "Swift works out the type for you, so var level = 1 is an Int."
+  },
+  {
+    "id": "fun-1",
+    "moduleID": "functions",
+    "text": "Which keyword starts a function declaration in Swift?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "def"
+      },
+      {
+        "id": 2,
+        "text": "function"
+      },
+      {
+        "id": 3,
+        "text": "func"
+      },
+      {
+        "id": 4,
+        "text": "fn"
+      }
+    ],
+    "correctChoiceID": 3,
+    "explanation": "Swift functions start with the func keyword."
+  },
+  {
+    "id": "fun-2",
+    "moduleID": "functions",
+    "text": "What does double(4) return?  func double(_ n: Int) -> Int { return n * 2 }",
+    "choices": [
+      {
+        "id": 1,
+        "text": "6"
+      },
+      {
+        "id": 2,
+        "text": "8"
+      },
+      {
+        "id": 3,
+        "text": "44"
+      },
+      {
+        "id": 4,
+        "text": "Nothing"
+      }
+    ],
+    "correctChoiceID": 2,
+    "explanation": "The function multiplies 4 by 2, giving 8."
+  },
+  {
+    "id": "fun-3",
+    "moduleID": "functions",
+    "text": "What does -> mean in a function declaration?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "It starts a comment"
+      },
+      {
+        "id": 2,
+        "text": "It calls another function"
+      },
+      {
+        "id": 3,
+        "text": "It introduces the return type"
+      },
+      {
+        "id": 4,
+        "text": "It marks a loop"
+      }
+    ],
+    "correctChoiceID": 3,
+    "explanation": "-> is followed by the type the function returns."
+  },
+  {
+    "id": "fun-4",
+    "moduleID": "functions",
+    "text": "How do you call  func greet(name: String)  ?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "greet(\"Asha\")"
+      },
+      {
+        "id": 2,
+        "text": "call greet(\"Asha\")"
+      },
+      {
+        "id": 3,
+        "text": "greet = \"Asha\""
+      },
+      {
+        "id": 4,
+        "text": "greet(name: \"Asha\")"
+      }
+    ],
+    "correctChoiceID": 4,
+    "explanation": "Argument labels are required unless the parameter uses an underscore."
+  },
+  {
+    "id": "fun-5",
+    "moduleID": "functions",
+    "text": "What does the underscore mean in  func add(_ a: Int, _ b: Int)  ?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "The parameters are private"
+      },
+      {
+        "id": 2,
+        "text": "Callers do not write argument labels"
+      },
+      {
+        "id": 3,
+        "text": "The parameters are optional"
+      },
+      {
+        "id": 4,
+        "text": "The values are ignored"
+      }
+    ],
+    "correctChoiceID": 2,
+    "explanation": "An underscore removes the argument label, so you call add(2, 3)."
+  },
+  {
+    "id": "opt-1",
+    "moduleID": "optionals",
+    "text": "What does  var nickname: String?  mean?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "nickname is a constant"
+      },
+      {
+        "id": 2,
+        "text": "nickname must always hold text"
+      },
+      {
+        "id": 3,
+        "text": "nickname holds a String or nil"
+      },
+      {
+        "id": 4,
+        "text": "nickname is an array"
+      }
+    ],
+    "correctChoiceID": 3,
+    "explanation": "The ? makes it an optional: it may hold a value or be nil."
+  },
+  {
+    "id": "opt-2",
+    "moduleID": "optionals",
+    "text": "Which is the safe way to handle a possibly missing value?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "Force unwrap with !"
+      },
+      {
+        "id": 2,
+        "text": "if let"
+      },
+      {
+        "id": 3,
+        "text": "as!"
+      },
+      {
+        "id": 4,
+        "text": "try!"
+      }
+    ],
+    "correctChoiceID": 2,
+    "explanation": "if let unwraps only when a value exists, so nothing crashes."
+  },
+  {
+    "id": "opt-3",
+    "moduleID": "optionals",
+    "text": "What happens when you force-unwrap (!) an optional that is nil?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "It returns 0"
+      },
+      {
+        "id": 2,
+        "text": "It returns an empty String"
+      },
+      {
+        "id": 3,
+        "text": "The compiler ignores it"
+      },
+      {
+        "id": 4,
+        "text": "The app crashes at runtime"
+      }
+    ],
+    "correctChoiceID": 4,
+    "explanation": "Force unwrapping nil causes a runtime crash."
+  },
+  {
+    "id": "opt-4",
+    "moduleID": "optionals",
+    "text": "What does  name ?? \"Guest\"  do?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "Uses \"Guest\" only when name is nil"
+      },
+      {
+        "id": 2,
+        "text": "Always returns \"Guest\""
+      },
+      {
+        "id": 3,
+        "text": "Force unwraps name"
+      },
+      {
+        "id": 4,
+        "text": "Compares two Strings"
+      }
+    ],
+    "correctChoiceID": 1,
+    "explanation": "?? is the nil-coalescing operator: it supplies a default value."
+  },
+  {
+    "id": "opt-5",
+    "moduleID": "optionals",
+    "text": "Which statement unwraps an optional and exits early if it is nil?",
+    "choices": [
+      {
+        "id": 1,
+        "text": "for"
+      },
+      {
+        "id": 2,
+        "text": "switch"
+      },
+      {
+        "id": 3,
+        "text": "defer"
+      },
+      {
+        "id": 4,
+        "text": "guard let"
+      }
+    ],
+    "correctChoiceID": 4,
+    "explanation": "guard let ... else { return } leaves the function when the value is missing."
+  }
+]
